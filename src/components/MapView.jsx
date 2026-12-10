@@ -2,6 +2,10 @@ import React, { useEffect, useRef } from 'react'
 import useKakaoLoader from '../hooks/useKakaoLoader'
 import { useFavoritesContext } from '../contexts/FavoritesContext'
 
+export const getDirectionUrl=(spot)=>
+  `https://map.kakao.com/link/to/${encodeURIComponent(spot.name)},${spot.lat},${spot.lng}`
+
+
 const makeInfoHtml = (spot,fav)=>`
         <div class="p-2 min-w-[160px]">
                     <div class="font-semibold text-sm">
@@ -9,6 +13,9 @@ const makeInfoHtml = (spot,fav)=>`
                     ${spot.name}</div>
                     <div class="text-xs text-slate-500 mt-1">${spot.detail || '-'}</div>
                     <div class="text-xs text-slate-500">${spot.phone || '-'}</div>
+                    <a href=${getDirectionUrl(spot)} target="_blank" rel="noreferror"  class="mt-2 inline-block rounded bg-yellow-300 px-2 py-0.5 text-xs font-semibold text-slate-900">
+                    길찾기
+                    </a>
                 </div>
 `
 
