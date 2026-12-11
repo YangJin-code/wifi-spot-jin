@@ -67,7 +67,7 @@ const MapPage = () => {
       </section>
       <aside className='flex min-h-0 flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm lg:order-first'>
         <div className='px-5 pt-4'>
-          <h2 className='text-base font-bold'>Wifi Spot</h2>
+          <h2 className='text-base font-bold'>상비약 편의점 Spot</h2>
           <p className='mt-1 text-xs text-slate-500'>
             전체 {wifiData.length.toLocaleString()}건 중
             <b className='text-blue-600'>

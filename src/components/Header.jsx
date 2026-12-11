@@ -18,7 +18,7 @@ const Header = () => {
               <circle cx="12" cy="20" r="1" fill="currentColor" />
             </svg>
           </div>
-          <div className='text-xs font-bold tracking-tight'>Wifi Spot</div>
+          <div className='text-xs font-bold tracking-tight'>상비약 편의점 Spot</div>
         </NavLink>
         <nav className='flex w-full pag-1 lg:flex-col lg:gap-2'>
           <NavLink to="/map"

@@ -5,7 +5,7 @@ const AboutPage = () => {
    <div className="mx-auto max-w-3xl rounded-2xl border border-slate-200 bg-white p-8 shadow-sm">
       <h1 className="text-xl font-bold">About</h1>
       <p className="mt-2 text-sm leading-relaxed text-slate-600">
-        WiFi Spot은 공공 와이파이 위치를 지도에서 찾을 수 있는 서비스입니다.
+        상비약 편의점 Spot은 상비약을 판매한는 편의점의 위치를 지도에서 찾을 수 있는 서비스입니다.
       </p>
       <ul className="mt-6 grid gap-3 text-sm sm:grid-cols-3">
         <li className="rounded-xl bg-slate-50 p-4"><b className="block text-blue-600">검색</b>이름·주소로 찾기</li>
